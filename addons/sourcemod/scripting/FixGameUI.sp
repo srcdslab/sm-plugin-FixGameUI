@@ -17,7 +17,7 @@ public Plugin myinfo =
 	name = "FixGameUI",
 	author = "hlstriker + GoD-Tony",
 	description = "Fixes game_ui entity bug.",
-	version = "2.2.2",
+	version = "2.2.3",
 	url = ""
 }
 
